@@ -53,7 +53,7 @@
                               EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.4" />
             <TextBlock TextWrapping="Wrap" Margin="0,3,0,0" FontSize="12"
                        Foreground="{DynamicResource ColorBrush3}"
-                       Text="至深寒意的正式版，也是Java版的一次小更新，发布于2026年12月8日。此次更新加入了冰封洞穴生物群系，加入了新方块冰晶、冰锥、脆冰、浮冰砖及其系列方块、雪砖及其系列方块、方解石的系列方块、新物品冰球和冰冻药…" />
+                       Text="至深寒意的正式版，也是Java版的一次小更新，发布于2026年12月8日。此次更新加入了新生物群系冰封洞穴、新方块冰晶、冰锥、脆冰、浮冰砖及其系列方块、雪砖及其系列方块、方解石的系列方块、新物品冰球和冰冻药水…" />
         </StackPanel>
 
         <!-- 版本 26.3（release，数据源 Mojang + Wiki） -->
@@ -82,17 +82,17 @@
                        Text="混沌立方的正式版，也是Java版的一次小更新，发布于2026年6月16日。此次更新加入了硫黄洞穴、硫黄、朱砂和硫方怪等内容，并修复了一些漏洞。" />
         </StackPanel>
 
-        <!-- 版本 26.4-rc-2（snapshot，数据源 Mojang + Wiki） -->
+        <!-- 版本 26.4.1-rc-1（snapshot，数据源 Mojang + Wiki） -->
         <StackPanel Margin="0,0,0,14">
             <local:MyListItem Margin="-5,0,-5,2" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/Anvil.png"
-                              Title="26.4-rc-2 · 快照"
-                              Info="2026-12-07 · 点击打开 Wiki 词条"
-                              ToolTip="在 Minecraft Wiki 上查看 26.4-rc-2"
-                              EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.4-rc-2" />
+                              Title="26.4.1-rc-1 · 快照"
+                              Info="2026-12-10 · 点击打开 Wiki 词条"
+                              ToolTip="在 Minecraft Wiki 上查看 26.4.1-rc-1"
+                              EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.4.1-rc-1" />
             <TextBlock TextWrapping="Wrap" Margin="0,3,0,0" FontSize="12"
                        Foreground="{DynamicResource ColorBrush3}"
-                       Text="Java版26.4的第2个，也是最后一个发布候选版本，发布于2026年12月7日，修复了一个漏洞。" />
+                       Text="Java版26.4.1的首个发布候选版本，发布于2026年12月10日。提高了Realms上传世界的限制，略微更改了游戏渲染。" />
         </StackPanel>
 
         <StackPanel Orientation="Horizontal">
@@ -134,13 +134,13 @@
             <local:MyListItem Grid.Row="0" Grid.Column="1"
                               Margin="-5,0,-5,0" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/Anvil.png"
-                              Title="Forge" Info="26.4-67.0.0"
+                              Title="Forge" Info="26.4-67.0.2"
                               ToolTip="打开 Forge 官网"
                               EventType="打开网页" EventData="https://files.minecraftforge.net/" />
             <local:MyListItem Grid.Row="0" Grid.Column="2"
                               Margin="-5,0,-5,0" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/NeoForge.png"
-                              Title="NeoForge" Info="26.4.0.4-beta"
+                              Title="NeoForge" Info="26.4.0.16-beta"
                               ToolTip="打开 NeoForge 官网"
                               EventType="打开网页" EventData="https://neoforged.net/" />
         </Grid>
@@ -217,12 +217,12 @@
                 <TextBlock Grid.Row="0" Grid.Column="0" Margin="0,0,16,7" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="数据更新于" />
                 <TextBlock Grid.Row="0" Grid.Column="1" Margin="0,0,0,7" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-10 16:53" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-11 18:22" />
 
                 <TextBlock Grid.Row="1" Grid.Column="0" Margin="0,0,16,0" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="下次自动更新" />
                 <TextBlock Grid.Row="1" Grid.Column="1" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-11 04:17" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-12 04:17" />
             </Grid>
 
             <!-- 右：刷新按钮 -->
