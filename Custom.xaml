@@ -66,7 +66,7 @@
                               EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.3" />
             <TextBlock TextWrapping="Wrap" Margin="0,3,0,0" FontSize="12"
                        Foreground="{DynamicResource ColorBrush3}"
-                       Text="奔赴荒野的正式版，也是Java版的一次小更新，发布于2026年9月15日。此次更新新增了斑驳森林生物群系，加入了杨树及其系列方块，以及相关自然方块，另加入了台阶和楼梯的羊毛和混凝土材质变种、坐垫和麦秆床，以及废…" />
+                       Text="奔赴荒野的正式版，也是Java版的一次小更新，发布于2026年9月15日。此次更新新增了斑驳森林生物群系，还加入了杨树及其系列方块，以及相关自然方块，另加入了台阶和楼梯的羊毛和混凝土材质变种、坐垫和麦秆床，以及…" />
         </StackPanel>
 
         <!-- 版本 26.2（release，数据源 Mojang + Wiki） -->
@@ -92,7 +92,7 @@
                               EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.4.1-rc-1" />
             <TextBlock TextWrapping="Wrap" Margin="0,3,0,0" FontSize="12"
                        Foreground="{DynamicResource ColorBrush3}"
-                       Text="Java版26.4.1的首个发布候选版本，发布于2026年12月10日。提高了Realms上传世界的限制，略微更改了游戏渲染。" />
+                       Text="Java版26.4.1的首个发布候选版本，发布于2026年12月10日，提高了Realms上传世界的限制，并略微更改了游戏渲染。" />
         </StackPanel>
 
         <StackPanel Orientation="Horizontal">
@@ -134,13 +134,13 @@
             <local:MyListItem Grid.Row="0" Grid.Column="1"
                               Margin="-5,0,-5,0" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/Anvil.png"
-                              Title="Forge" Info="26.4-67.0.2"
+                              Title="Forge" Info="26.4-67.0.4"
                               ToolTip="打开 Forge 官网"
                               EventType="打开网页" EventData="https://files.minecraftforge.net/" />
             <local:MyListItem Grid.Row="0" Grid.Column="2"
                               Margin="-5,0,-5,0" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/NeoForge.png"
-                              Title="NeoForge" Info="26.4.0.16-beta"
+                              Title="NeoForge" Info="26.4.0.21-beta"
                               ToolTip="打开 NeoForge 官网"
                               EventType="打开网页" EventData="https://neoforged.net/" />
         </Grid>
@@ -217,12 +217,12 @@
                 <TextBlock Grid.Row="0" Grid.Column="0" Margin="0,0,16,7" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="数据更新于" />
                 <TextBlock Grid.Row="0" Grid.Column="1" Margin="0,0,0,7" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-11 18:22" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-12 18:35" />
 
                 <TextBlock Grid.Row="1" Grid.Column="0" Margin="0,0,16,0" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="下次自动更新" />
                 <TextBlock Grid.Row="1" Grid.Column="1" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-12 04:17" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-13 04:17" />
             </Grid>
 
             <!-- 右：刷新按钮 -->
