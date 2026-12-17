@@ -43,10 +43,23 @@
 <local:MyCard Title="近期版本更新" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="25,40,23,15">
 
-        <!-- 版本 26.4（release，数据源 Mojang + Wiki） -->
+        <!-- 版本 26.4.1（release，数据源 Mojang + Wiki） -->
         <StackPanel Margin="0,0,0,14">
             <local:MyListItem Margin="-5,0,-5,2" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/Grass.png"
+                              Title="26.4.1 · 热修复"
+                              Info="2026-12-17 · 点击打开 Wiki 词条"
+                              ToolTip="在 Minecraft Wiki 上查看 26.4.1"
+                              EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.4.1" />
+            <TextBlock TextWrapping="Wrap" Margin="0,3,0,0" FontSize="12"
+                       Foreground="{DynamicResource ColorBrush3}"
+                       Text="Java版的一次热修复更新，发布于2026年12月17日，提高了Realms上传世界的限制，并修复了一些漏洞。" />
+        </StackPanel>
+
+        <!-- 版本 26.4（release，数据源 Mojang + Wiki） -->
+        <StackPanel Margin="0,0,0,14">
+            <local:MyListItem Margin="-5,0,-5,2" Type="Clickable"
+                              Logo="pack://application:,,,/images/Blocks/CommandBlock.png"
                               Title="26.4 · 至深寒意"
                               Info="2026-12-08 · 点击打开 Wiki 词条"
                               ToolTip="在 Minecraft Wiki 上查看 26.4"
@@ -59,7 +72,7 @@
         <!-- 版本 26.3（release，数据源 Mojang + Wiki） -->
         <StackPanel Margin="0,0,0,14">
             <local:MyListItem Margin="-5,0,-5,2" Type="Clickable"
-                              Logo="pack://application:,,,/images/Blocks/CommandBlock.png"
+                              Logo="pack://application:,,,/images/Blocks/GoldBlock.png"
                               Title="26.3 · 奔赴荒野"
                               Info="2026-09-15 · 点击打开 Wiki 词条"
                               ToolTip="在 Minecraft Wiki 上查看 26.3"
@@ -67,19 +80,6 @@
             <TextBlock TextWrapping="Wrap" Margin="0,3,0,0" FontSize="12"
                        Foreground="{DynamicResource ColorBrush3}"
                        Text="奔赴荒野的正式版，也是Java版的一次小更新，发布于2026年9月15日。此次更新新增了斑驳森林生物群系，加入了杨树及其系列方块，以及相关自然方块，另加入了台阶和楼梯的羊毛和混凝土材质变种、坐垫和麦秆床，以及废…" />
-        </StackPanel>
-
-        <!-- 版本 26.2（release，数据源 Mojang + Wiki） -->
-        <StackPanel Margin="0,0,0,14">
-            <local:MyListItem Margin="-5,0,-5,2" Type="Clickable"
-                              Logo="pack://application:,,,/images/Blocks/GoldBlock.png"
-                              Title="26.2 · 混沌立方"
-                              Info="2026-06-16 · 点击打开 Wiki 词条"
-                              ToolTip="在 Minecraft Wiki 上查看 26.2"
-                              EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.2" />
-            <TextBlock TextWrapping="Wrap" Margin="0,3,0,0" FontSize="12"
-                       Foreground="{DynamicResource ColorBrush3}"
-                       Text="混沌立方的正式版，也是Java版的一次小更新，发布于2026年6月16日。此次更新加入了硫黄洞穴、硫黄、朱砂和硫方怪等内容，并修复了一些漏洞。" />
         </StackPanel>
 
         <!-- 版本 26.4.1-rc-4（snapshot，数据源 Mojang + Wiki） -->
@@ -92,7 +92,7 @@
                               EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.4.1-rc-4" />
             <TextBlock TextWrapping="Wrap" Margin="0,3,0,0" FontSize="12"
                        Foreground="{DynamicResource ColorBrush3}"
-                       Text="Java版26.4.1的第4个发布候选版本，发布于2026年12月16日，修复了一个漏洞。" />
+                       Text="Java版26.4.1的第4个，也是最后一个发布候选版本，发布于2026年12月16日，修复了一个漏洞。" />
         </StackPanel>
 
         <StackPanel Orientation="Horizontal">
@@ -134,13 +134,13 @@
             <local:MyListItem Grid.Row="0" Grid.Column="1"
                               Margin="-5,0,-5,0" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/Anvil.png"
-                              Title="Forge" Info="26.4-67.0.6"
+                              Title="Forge" Info="26.4.1-68.0.0"
                               ToolTip="打开 Forge 官网"
                               EventType="打开网页" EventData="https://files.minecraftforge.net/" />
             <local:MyListItem Grid.Row="0" Grid.Column="2"
                               Margin="-5,0,-5,0" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/NeoForge.png"
-                              Title="NeoForge" Info="26.4.0.34-beta"
+                              Title="NeoForge" Info="26.4.1.0-beta"
                               ToolTip="打开 NeoForge 官网"
                               EventType="打开网页" EventData="https://neoforged.net/" />
         </Grid>
@@ -160,7 +160,7 @@
             <local:MyListItem Grid.Row="0" Grid.Column="0"
                               Margin="-5,0,-5,0" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/Egg.png"
-                              Title="Paper" Info="26.4"
+                              Title="Paper" Info="26.4.1"
                               ToolTip="打开 Paper 官网"
                               EventType="打开网页" EventData="https://papermc.io/downloads/paper" />
             <local:MyListItem Grid.Row="0" Grid.Column="1"
@@ -184,7 +184,7 @@
             <local:MyListItem Grid.Row="1" Grid.Column="1"
                               Margin="-5,0,-5,0" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/CommandBlock.png"
-                              Title="Spigot" Info="26.4"
+                              Title="Spigot" Info="26.4.1"
                               ToolTip="打开 Spigot 官网"
                               EventType="打开网页" EventData="https://www.spigotmc.org/" />
         </Grid>
@@ -217,12 +217,12 @@
                 <TextBlock Grid.Row="0" Grid.Column="0" Margin="0,0,16,7" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="数据更新于" />
                 <TextBlock Grid.Row="0" Grid.Column="1" Margin="0,0,0,7" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-17 09:26" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-18 07:40" />
 
                 <TextBlock Grid.Row="1" Grid.Column="0" Margin="0,0,16,0" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="下次自动更新" />
                 <TextBlock Grid.Row="1" Grid.Column="1" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-18 04:17" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-19 04:17" />
             </Grid>
 
             <!-- 右：刷新按钮 -->
