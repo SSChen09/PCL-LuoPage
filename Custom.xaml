@@ -82,17 +82,17 @@
                        Text="混沌立方的正式版，也是Java版的一次小更新，发布于2026年6月16日。此次更新加入了硫黄洞穴、硫黄、朱砂和硫方怪等内容，并修复了一些漏洞。" />
         </StackPanel>
 
-        <!-- 版本 26.4.1-rc-3（snapshot，数据源 Mojang + Wiki） -->
+        <!-- 版本 26.4.1-rc-4（snapshot，数据源 Mojang + Wiki） -->
         <StackPanel Margin="0,0,0,14">
             <local:MyListItem Margin="-5,0,-5,2" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/Anvil.png"
-                              Title="26.4.1-rc-3 · 快照"
-                              Info="2026-12-15 · 点击打开 Wiki 词条"
-                              ToolTip="在 Minecraft Wiki 上查看 26.4.1-rc-3"
-                              EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.4.1-rc-3" />
+                              Title="26.4.1-rc-4 · 快照"
+                              Info="2026-12-16 · 点击打开 Wiki 词条"
+                              ToolTip="在 Minecraft Wiki 上查看 26.4.1-rc-4"
+                              EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.4.1-rc-4" />
             <TextBlock TextWrapping="Wrap" Margin="0,3,0,0" FontSize="12"
                        Foreground="{DynamicResource ColorBrush3}"
-                       Text="Java版26.4.1的第3个发布候选版本，发布于2026年12月15日，修复了一个漏洞。" />
+                       Text="Java版26.4.1的第4个发布候选版本，发布于2026年12月16日，修复了一个漏洞。" />
         </StackPanel>
 
         <StackPanel Orientation="Horizontal">
@@ -217,12 +217,12 @@
                 <TextBlock Grid.Row="0" Grid.Column="0" Margin="0,0,16,7" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="数据更新于" />
                 <TextBlock Grid.Row="0" Grid.Column="1" Margin="0,0,0,7" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-16 17:13" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-17 09:26" />
 
                 <TextBlock Grid.Row="1" Grid.Column="0" Margin="0,0,16,0" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="下次自动更新" />
                 <TextBlock Grid.Row="1" Grid.Column="1" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-17 04:17" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-18 04:17" />
             </Grid>
 
             <!-- 右：刷新按钮 -->
