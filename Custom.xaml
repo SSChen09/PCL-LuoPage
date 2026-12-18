@@ -53,7 +53,7 @@
                               EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.4.1" />
             <TextBlock TextWrapping="Wrap" Margin="0,3,0,0" FontSize="12"
                        Foreground="{DynamicResource ColorBrush3}"
-                       Text="Java版的一次热修复更新，发布于2026年12月17日，提高了Realms上传世界的限制，并修复了一些漏洞。" />
+                       Text="Java版的一次热修复更新，发布于2026年12月17日，提高了Realms上传世界的最大文件大小标准，并修复了一些漏洞。此版本不兼容26.4的服务端。" />
         </StackPanel>
 
         <!-- 版本 26.4（release，数据源 Mojang + Wiki） -->
@@ -134,13 +134,13 @@
             <local:MyListItem Grid.Row="0" Grid.Column="1"
                               Margin="-5,0,-5,0" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/Anvil.png"
-                              Title="Forge" Info="26.4.1-68.0.0"
+                              Title="Forge" Info="26.4.1-68.0.1"
                               ToolTip="打开 Forge 官网"
                               EventType="打开网页" EventData="https://files.minecraftforge.net/" />
             <local:MyListItem Grid.Row="0" Grid.Column="2"
                               Margin="-5,0,-5,0" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/NeoForge.png"
-                              Title="NeoForge" Info="26.4.1.0-beta"
+                              Title="NeoForge" Info="26.4.1.3-beta"
                               ToolTip="打开 NeoForge 官网"
                               EventType="打开网页" EventData="https://neoforged.net/" />
         </Grid>
@@ -217,12 +217,12 @@
                 <TextBlock Grid.Row="0" Grid.Column="0" Margin="0,0,16,7" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="数据更新于" />
                 <TextBlock Grid.Row="0" Grid.Column="1" Margin="0,0,0,7" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-18 07:40" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-19 07:44" />
 
                 <TextBlock Grid.Row="1" Grid.Column="0" Margin="0,0,16,0" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="下次自动更新" />
                 <TextBlock Grid.Row="1" Grid.Column="1" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-19 04:17" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-20 04:17" />
             </Grid>
 
             <!-- 右：刷新按钮 -->
