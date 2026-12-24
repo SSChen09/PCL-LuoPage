@@ -60,13 +60,13 @@
         <StackPanel Margin="0,0,0,14">
             <local:MyListItem Margin="-5,0,-5,2" Type="Clickable"
                               Logo="pack://application:,,,/images/Blocks/CommandBlock.png"
-                              Title="26.4 · 至深寒意"
+                              Title="26.4 · 正式版"
                               Info="2026-12-08 · 点击打开 Wiki 词条"
                               ToolTip="在 Minecraft Wiki 上查看 26.4"
                               EventType="打开网页" EventData="https://zh.minecraft.wiki/w/Java%E7%89%8826.4" />
             <TextBlock TextWrapping="Wrap" Margin="0,3,0,0" FontSize="12"
                        Foreground="{DynamicResource ColorBrush3}"
-                       Text="至深寒意的正式版，也是Java版的一次小更新，发布于2026年12月8日。此次更新加入了新生物群系冰封洞穴、新方块冰晶、冰锥、脆冰、浮冰砖及其系列方块、雪砖及其系列方块、方解石的系列方块、新物品冰球和冰冻药水…" />
+                       Text="至深寒意的首个正式版，也是Java版的一次小更新，发布于2026年12月8日。此次更新加入了新生物群系冰封洞穴、新方块冰晶、冰锥、脆冰、浮冰砖及其系列方块、雪砖及其系列方块、方解石的系列方块、新物品冰球和冰冻药…" />
         </StackPanel>
 
         <!-- 版本 26.3（release，数据源 Mojang + Wiki） -->
@@ -217,12 +217,12 @@
                 <TextBlock Grid.Row="0" Grid.Column="0" Margin="0,0,16,7" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="数据更新于" />
                 <TextBlock Grid.Row="0" Grid.Column="1" Margin="0,0,0,7" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-23 08:32" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-24 08:28" />
 
                 <TextBlock Grid.Row="1" Grid.Column="0" Margin="0,0,16,0" FontSize="12"
                            Foreground="{DynamicResource ColorBrush3}" Text="下次自动更新" />
                 <TextBlock Grid.Row="1" Grid.Column="1" FontSize="12" FontWeight="Bold"
-                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-24 04:17" />
+                           Foreground="{DynamicResource ColorBrush1}" Text="2026-12-25 04:17" />
             </Grid>
 
             <!-- 右：刷新按钮 -->
